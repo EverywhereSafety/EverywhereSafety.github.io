@@ -1328,6 +1328,32 @@
    "content_hash": "fe8456a8aebb0fec",
    "thumb": "daily-51.thumb.svg",
    "url": "daily-51.json"
+  },
+  {
+   "n": 52,
+   "id": "daily-52",
+   "date": "2026-12-02",
+   "weekday": "wednesday",
+   "special": null,
+   "title": "A Berth for the Dead",
+   "blurb": "Land is three days off, the radio has gone quiet, and the purser has started counting heads.",
+   "setting": {
+    "id": "liner",
+    "name": "RMS Aurelia"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     5,
+     10
+    ]
+   },
+   "accent": "#1e5a7a",
+   "content_hash": "05c57b2bba442d06",
+   "thumb": "daily-52.thumb.svg",
+   "url": "daily-52.json"
   }
  ]
 }
