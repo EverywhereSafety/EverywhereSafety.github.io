@@ -1354,6 +1354,32 @@
    "content_hash": "05c57b2bba442d06",
    "thumb": "daily-52.thumb.svg",
    "url": "daily-52.json"
+  },
+  {
+   "n": 53,
+   "id": "daily-53",
+   "date": "2026-12-03",
+   "weekday": "thursday",
+   "special": null,
+   "title": "The Show Must Go On",
+   "blurb": "Applause, encores and a final scene that was never in the script.",
+   "setting": {
+    "id": "theatre",
+    "name": "The Rosalind Theatre"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     7,
+     15
+    ]
+   },
+   "accent": "#9b2335",
+   "content_hash": "6f7964b871fe2ca5",
+   "thumb": "daily-53.thumb.svg",
+   "url": "daily-53.json"
   }
  ]
 }
