@@ -1380,6 +1380,58 @@
    "content_hash": "6f7964b871fe2ca5",
    "thumb": "daily-53.thumb.svg",
    "url": "daily-53.json"
+  },
+  {
+   "n": 54,
+   "id": "daily-54",
+   "date": "2026-12-04",
+   "weekday": "friday",
+   "special": null,
+   "title": "A Family Matter",
+   "blurb": "The guests dressed for dinner. One of them dressed for murder.",
+   "setting": {
+    "id": "manor",
+    "name": "Alderwick Manor"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     8,
+     15
+    ]
+   },
+   "accent": "#3d6a5b",
+   "content_hash": "7346bb1f2ffcdc48",
+   "thumb": "daily-54.thumb.svg",
+   "url": "daily-54.json"
+  },
+  {
+   "n": 55,
+   "id": "daily-55",
+   "date": "2026-12-05",
+   "weekday": "saturday",
+   "special": null,
+   "title": "Last Admission",
+   "blurb": "The doors were locked at midnight. When they opened again, the guest list was one name shorter.",
+   "setting": {
+    "id": "museum",
+    "name": "The Halloway Museum"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     11,
+     22
+    ]
+   },
+   "accent": "#8e2c32",
+   "content_hash": "b74e363e1517664e",
+   "thumb": "daily-55.thumb.svg",
+   "url": "daily-55.json"
   }
  ]
 }
