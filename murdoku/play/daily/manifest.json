@@ -1432,6 +1432,32 @@
    "content_hash": "b74e363e1517664e",
    "thumb": "daily-55.thumb.svg",
    "url": "daily-55.json"
+  },
+  {
+   "n": 56,
+   "id": "daily-56",
+   "date": "2026-12-06",
+   "weekday": "sunday",
+   "special": "Sunday Special",
+   "title": "End of Term",
+   "blurb": "Somewhere in the college a rare first edition has vanished, and so has a fellow.",
+   "setting": {
+    "id": "library",
+    "name": "St Aldhelm's College"
+   },
+   "size": "9×9",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     17,
+     38
+    ]
+   },
+   "accent": "#7d2a2e",
+   "content_hash": "eba96fdeb1965959",
+   "thumb": "daily-56.thumb.svg",
+   "url": "daily-56.json"
   }
  ]
 }
