@@ -1458,6 +1458,32 @@
    "content_hash": "eba96fdeb1965959",
    "thumb": "daily-56.thumb.svg",
    "url": "daily-56.json"
+  },
+  {
+   "n": 57,
+   "id": "daily-57",
+   "date": "2026-12-07",
+   "weekday": "monday",
+   "special": null,
+   "title": "Black Ice",
+   "blurb": "The lodge has a guest book, a locked door and a host who never takes a day off.",
+   "setting": {
+    "id": "chalet",
+    "name": "Edelweiss Lodge"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "easy",
+    "label": "Easy",
+    "minutes": [
+     2,
+     6
+    ]
+   },
+   "accent": "#a23b2c",
+   "content_hash": "4e2382c7f991fe5e",
+   "thumb": "daily-57.thumb.svg",
+   "url": "daily-57.json"
   }
  ]
 }
