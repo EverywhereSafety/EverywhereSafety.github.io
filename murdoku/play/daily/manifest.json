@@ -1484,6 +1484,32 @@
    "content_hash": "4e2382c7f991fe5e",
    "thumb": "daily-57.thumb.svg",
    "url": "daily-57.json"
+  },
+  {
+   "n": 58,
+   "id": "daily-58",
+   "date": "2026-12-08",
+   "weekday": "tuesday",
+   "special": null,
+   "title": "A Matter of Record",
+   "blurb": "Some books here are chained in place. Some secrets ought to have been.",
+   "setting": {
+    "id": "library",
+    "name": "St Aldhelm's College"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     3,
+     7
+    ]
+   },
+   "accent": "#7d2a2e",
+   "content_hash": "d91217fda72de896",
+   "thumb": "daily-58.thumb.svg",
+   "url": "daily-58.json"
   }
  ]
 }
