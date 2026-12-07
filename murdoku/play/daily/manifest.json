@@ -1510,6 +1510,32 @@
    "content_hash": "d91217fda72de896",
    "thumb": "daily-58.thumb.svg",
    "url": "daily-58.json"
+  },
+  {
+   "n": 59,
+   "id": "daily-59",
+   "date": "2026-12-09",
+   "weekday": "wednesday",
+   "special": null,
+   "title": "First-Class Murder",
+   "blurb": "The whistle sounds at dawn. By then, the killer hopes to be ashore.",
+   "setting": {
+    "id": "liner",
+    "name": "RMS Aurelia"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     5,
+     10
+    ]
+   },
+   "accent": "#1e5a7a",
+   "content_hash": "c4e01f51b50e269d",
+   "thumb": "daily-59.thumb.svg",
+   "url": "daily-59.json"
   }
  ]
 }
