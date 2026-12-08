@@ -1536,6 +1536,32 @@
    "content_hash": "c4e01f51b50e269d",
    "thumb": "daily-59.thumb.svg",
    "url": "daily-59.json"
+  },
+  {
+   "n": 60,
+   "id": "daily-60",
+   "date": "2026-12-10",
+   "weekday": "thursday",
+   "special": null,
+   "title": "Forgetting Your Lines",
+   "blurb": "Everyone in the company knows their lines. Somebody also knew their cue.",
+   "setting": {
+    "id": "theatre",
+    "name": "The Rosalind Theatre"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     7,
+     15
+    ]
+   },
+   "accent": "#9b2335",
+   "content_hash": "ee87316a6c6800df",
+   "thumb": "daily-60.thumb.svg",
+   "url": "daily-60.json"
   }
  ]
 }
