@@ -1562,6 +1562,32 @@
    "content_hash": "ee87316a6c6800df",
    "thumb": "daily-60.thumb.svg",
    "url": "daily-60.json"
+  },
+  {
+   "n": 61,
+   "id": "daily-61",
+   "date": "2026-12-11",
+   "weekday": "friday",
+   "special": null,
+   "title": "Bed of Thorns",
+   "blurb": "The estate is famous for its rare specimens. Tonight it gains one more.",
+   "setting": {
+    "id": "glasshouse",
+    "name": "Thornbury Glasshouses"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     8,
+     15
+    ]
+   },
+   "accent": "#2f7d5f",
+   "content_hash": "acf4ce456e8ce171",
+   "thumb": "daily-61.thumb.svg",
+   "url": "daily-61.json"
   }
  ]
 }
