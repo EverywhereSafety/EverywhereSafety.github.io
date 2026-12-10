@@ -1588,6 +1588,32 @@
    "content_hash": "acf4ce456e8ce171",
    "thumb": "daily-61.thumb.svg",
    "url": "daily-61.json"
+  },
+  {
+   "n": 62,
+   "id": "daily-62",
+   "date": "2026-12-12",
+   "weekday": "saturday",
+   "special": null,
+   "title": "Mind the Gap",
+   "blurb": "Snow on the tracks, candles at supper and a secret in every compartment.",
+   "setting": {
+    "id": "train",
+    "name": "The Midnight Meridian"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     11,
+     22
+    ]
+   },
+   "accent": "#2f5c48",
+   "content_hash": "eded7ca402f3780c",
+   "thumb": "daily-62.thumb.svg",
+   "url": "daily-62.json"
   }
  ]
 }
