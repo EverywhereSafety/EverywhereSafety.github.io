@@ -1614,6 +1614,32 @@
    "content_hash": "eded7ca402f3780c",
    "thumb": "daily-62.thumb.svg",
    "url": "daily-62.json"
+  },
+  {
+   "n": 63,
+   "id": "daily-63",
+   "date": "2026-12-13",
+   "weekday": "sunday",
+   "special": "Sunday Special",
+   "title": "The Pharaoh's Secret",
+   "blurb": "The doors were locked at midnight. When they opened again, the guest list was one name shorter.",
+   "setting": {
+    "id": "museum",
+    "name": "The Halloway Museum"
+   },
+   "size": "9×9",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     17,
+     38
+    ]
+   },
+   "accent": "#8e2c32",
+   "content_hash": "4c8bc5cf1d33d67e",
+   "thumb": "daily-63.thumb.svg",
+   "url": "daily-63.json"
   }
  ]
 }
