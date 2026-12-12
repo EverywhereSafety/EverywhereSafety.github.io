@@ -1640,6 +1640,32 @@
    "content_hash": "4c8bc5cf1d33d67e",
    "thumb": "daily-63.thumb.svg",
    "url": "daily-63.json"
+  },
+  {
+   "n": 64,
+   "id": "daily-64",
+   "date": "2026-12-14",
+   "weekday": "monday",
+   "special": null,
+   "title": "Passport Control",
+   "blurb": "The conductor has checked every ticket but one. That passenger has stopped answering the door.",
+   "setting": {
+    "id": "train",
+    "name": "The Midnight Meridian"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "easy",
+    "label": "Easy",
+    "minutes": [
+     2,
+     6
+    ]
+   },
+   "accent": "#2f5c48",
+   "content_hash": "79c7dc304a1f9f56",
+   "thumb": "daily-64.thumb.svg",
+   "url": "daily-64.json"
   }
  ]
 }
