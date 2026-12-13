@@ -1666,6 +1666,32 @@
    "content_hash": "79c7dc304a1f9f56",
    "thumb": "daily-64.thumb.svg",
    "url": "daily-64.json"
+  },
+  {
+   "n": 65,
+   "id": "daily-65",
+   "date": "2026-12-15",
+   "weekday": "tuesday",
+   "special": null,
+   "title": "Thin Ice",
+   "blurb": "A ski champion, an old rival and a long night that only one of them survived.",
+   "setting": {
+    "id": "chalet",
+    "name": "Edelweiss Lodge"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     3,
+     7
+    ]
+   },
+   "accent": "#a23b2c",
+   "content_hash": "73915e0101bf258b",
+   "thumb": "daily-65.thumb.svg",
+   "url": "daily-65.json"
   }
  ]
 }
