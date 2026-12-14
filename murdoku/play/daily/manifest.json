@@ -1692,6 +1692,32 @@
    "content_hash": "73915e0101bf258b",
    "thumb": "daily-65.thumb.svg",
    "url": "daily-65.json"
+  },
+  {
+   "n": 66,
+   "id": "daily-66",
+   "date": "2026-12-16",
+   "weekday": "wednesday",
+   "special": null,
+   "title": "Typecast",
+   "blurb": "The leading lady is furious, the director is drunk, and the understudy has never looked happier.",
+   "setting": {
+    "id": "theatre",
+    "name": "The Rosalind Theatre"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     5,
+     10
+    ]
+   },
+   "accent": "#9b2335",
+   "content_hash": "a39f78ef1c8d0133",
+   "thumb": "daily-66.thumb.svg",
+   "url": "daily-66.json"
   }
  ]
 }
