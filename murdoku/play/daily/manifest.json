@@ -1718,6 +1718,58 @@
    "content_hash": "a39f78ef1c8d0133",
    "thumb": "daily-66.thumb.svg",
    "url": "daily-66.json"
+  },
+  {
+   "n": 67,
+   "id": "daily-67",
+   "date": "2026-12-17",
+   "weekday": "thursday",
+   "special": null,
+   "title": "Port and Poison",
+   "blurb": "Three generations under one roof, and not one of them willing to leave before the lawyers do.",
+   "setting": {
+    "id": "manor",
+    "name": "Alderwick Manor"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     7,
+     15
+    ]
+   },
+   "accent": "#3d6a5b",
+   "content_hash": "3239e401ec26a259",
+   "thumb": "daily-67.thumb.svg",
+   "url": "daily-67.json"
+  },
+  {
+   "n": 68,
+   "id": "daily-68",
+   "date": "2026-12-18",
+   "weekday": "friday",
+   "special": null,
+   "title": "Seeds of Doubt",
+   "blurb": "The head gardener knows which plants can kill. So, it seems, does somebody else.",
+   "setting": {
+    "id": "glasshouse",
+    "name": "Thornbury Glasshouses"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     8,
+     15
+    ]
+   },
+   "accent": "#2f7d5f",
+   "content_hash": "1609dab9102cd055",
+   "thumb": "daily-68.thumb.svg",
+   "url": "daily-68.json"
   }
  ]
 }
