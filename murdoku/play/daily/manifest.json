@@ -1770,6 +1770,32 @@
    "content_hash": "1609dab9102cd055",
    "thumb": "daily-68.thumb.svg",
    "url": "daily-68.json"
+  },
+  {
+   "n": 69,
+   "id": "daily-69",
+   "date": "2026-12-19",
+   "weekday": "saturday",
+   "special": null,
+   "title": "The Visiting Scholar",
+   "blurb": "Some books here are chained in place. Some secrets ought to have been.",
+   "setting": {
+    "id": "library",
+    "name": "St Aldhelm's College"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     11,
+     22
+    ]
+   },
+   "accent": "#7d2a2e",
+   "content_hash": "ae9677f79322f8e9",
+   "thumb": "daily-69.thumb.svg",
+   "url": "daily-69.json"
   }
  ]
 }
