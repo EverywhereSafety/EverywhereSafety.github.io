@@ -1796,6 +1796,32 @@
    "content_hash": "ae9677f79322f8e9",
    "thumb": "daily-69.thumb.svg",
    "url": "daily-69.json"
+  },
+  {
+   "n": 70,
+   "id": "daily-70",
+   "date": "2026-12-20",
+   "weekday": "sunday",
+   "special": "Sunday Special",
+   "title": "The Fourth Funnel",
+   "blurb": "The captain's dinner, the last of the champagne, and one empty seat that nobody can explain.",
+   "setting": {
+    "id": "liner",
+    "name": "RMS Aurelia"
+   },
+   "size": "9×9",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     17,
+     38
+    ]
+   },
+   "accent": "#1e5a7a",
+   "content_hash": "ba184d92a76400f4",
+   "thumb": "daily-70.thumb.svg",
+   "url": "daily-70.json"
   }
  ]
 }
