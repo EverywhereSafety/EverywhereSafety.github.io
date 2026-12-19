@@ -1822,6 +1822,32 @@
    "content_hash": "ba184d92a76400f4",
    "thumb": "daily-70.thumb.svg",
    "url": "daily-70.json"
+  },
+  {
+   "n": 71,
+   "id": "daily-71",
+   "date": "2026-12-21",
+   "weekday": "monday",
+   "special": null,
+   "title": "Night Train to Nowhere",
+   "blurb": "Nobody gets off until morning, which is exactly what the killer was counting on.",
+   "setting": {
+    "id": "train",
+    "name": "The Midnight Meridian"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "easy",
+    "label": "Easy",
+    "minutes": [
+     2,
+     6
+    ]
+   },
+   "accent": "#2f5c48",
+   "content_hash": "52ee9775c29a1e16",
+   "thumb": "daily-71.thumb.svg",
+   "url": "daily-71.json"
   }
  ]
 }
