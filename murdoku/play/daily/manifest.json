@@ -1874,6 +1874,32 @@
    "content_hash": "16adfecfa3bb468f",
    "thumb": "daily-72.thumb.svg",
    "url": "daily-72.json"
+  },
+  {
+   "n": 73,
+   "id": "daily-73",
+   "date": "2026-12-23",
+   "weekday": "wednesday",
+   "special": null,
+   "title": "The Ghost Light",
+   "blurb": "Backstage, everyone has a motive. Out front, the audience is still applauding.",
+   "setting": {
+    "id": "theatre",
+    "name": "The Rosalind Theatre"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     5,
+     10
+    ]
+   },
+   "accent": "#9b2335",
+   "content_hash": "f3f4023bfc57a3d5",
+   "thumb": "daily-73.thumb.svg",
+   "url": "daily-73.json"
   }
  ]
 }
