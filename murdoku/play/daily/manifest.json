@@ -1900,6 +1900,32 @@
    "content_hash": "f3f4023bfc57a3d5",
    "thumb": "daily-73.thumb.svg",
    "url": "daily-73.json"
+  },
+  {
+   "n": 74,
+   "id": "daily-74",
+   "date": "2026-12-24",
+   "weekday": "thursday",
+   "special": "Christmas Eve",
+   "title": "Not a Creature Was Stirring",
+   "blurb": "The stockings are hung, the house is asleep, and one guest has made a very naughty list.",
+   "setting": {
+    "id": "manor",
+    "name": "Alderwick Manor"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     5,
+     10
+    ]
+   },
+   "accent": "#3d6a5b",
+   "content_hash": "31254b6fc97de36d",
+   "thumb": "daily-74.thumb.svg",
+   "url": "daily-74.json"
   }
  ]
 }
