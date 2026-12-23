@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=20261223-hub">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,7 +30,7 @@
     "url": "https://everywheresafety.github.io/",
     "logo": "https://avatars.githubusercontent.com/u/334873385?v=4",
     "description": "Safety, privacy, and long-horizon agents for AI embedded in everyday life.",
-    "sameAs": ["https://github.com/EverywhereSafety", "https://www.youtube.com/channel/UCbXSlHE4YvJx7P4ocvwhQQg"]
+    "sameAs": ["https://github.com/EverywhereSafety", "https://huggingface.co/EverywhereSafety", "https://www.youtube.com/channel/UCbXSlHE4YvJx7P4ocvwhQQg"]
   }
   </script>
 
@@ -38,96 +38,83 @@
 <script defer src="https://everywheresafety.github.io/assets/analytics.js"></script>
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header home-header">
     <a class="brand" href="./" aria-label="Everywhere Safety home">Everywhere Safety<span>.</span></a>
-    <nav aria-label="Primary navigation"><a href="#research">Research</a><a href="blog/">Blog</a><a href="#videos">Videos</a><a href="https://github.com/EverywhereSafety">GitHub ↗</a></nav>
+    <nav aria-label="Primary navigation"><a href="#research">Research</a><a href="blog/">Blog</a><a href="#videos">Videos</a><a href="https://github.com/EverywhereSafety">GitHub ↗</a><a href="https://huggingface.co/EverywhereSafety">Hugging Face ↗</a></nav>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">Safety · Privacy · Long-horizon agents</p>
         <h1>Safe intelligence,<br>wherever it acts.</h1>
-        <p class="lede">As AI becomes embedded across everyday life, we study how intelligent systems can act safely, protect privacy, and remain reliable over long horizons, wherever they operate.</p>
-        <div class="hero-actions"><a class="button primary" href="#research">Research</a><a class="button" href="blog/">Blog</a><a class="button" href="#videos">Videos ▶</a><a class="button" href="https://github.com/EverywhereSafety">GitHub ↗</a></div>
+        <p class="lede">We study how AI agents can act safely, protect privacy, and stay reliable over long horizons.</p>
       </div>
       <aside class="latest" aria-label="Latest research">
-        <p class="latest-label">Latest · November 2026</p>
         <a class="latest-report" href="https://xinjie-shen.com/post/rlmisalignment/">
           <div class="report-body">
-            <span class="report-kicker">Agentic RL · Contextual safety</span>
             <h2>Shortcuts &amp; Boundaries: Verifiable RL Misalignment and Contextual Safety Learning</h2>
             <div class="report-marks"><img class="report-mark-icon" src="assets/everywhere-safety-mark-white.png" alt="" width="62" height="40"><strong>Everywhere Safety</strong><span>Nov 2026</span></div>
           </div>
-          <strong class="report-action">Read the interactive blog ↗</strong>
+          <strong class="report-action">Interactive blog ↗</strong>
         </a>
-        <a class="latest-video" href="https://arxiv.org/abs/2611.12865">Read the paper on arXiv ↗</a>
+        <a class="latest-video" href="https://arxiv.org/abs/2611.12865">arXiv ↗</a>
       </aside>
     </section>
 
     <section id="research" class="research" aria-labelledby="research-title">
-      <h2 id="research-title" class="research-title">Research Branch</h2>
+      <h2 id="research-title" class="research-title">Research</h2>
 
       <div class="branch-grid">
       <article class="research-branch">
-        <header class="branch-heading">
-          <span>01</span>
-          <div><h2>Attack &amp; Defense</h2><p>From <span class="concept tone-attack">adaptive, locally benign attacks</span>, to <span class="concept tone-intervene">correctly timed intervention</span>, to <span class="concept tone-state">agentic safety that reasons over state and harm-enabling actions</span>.</p></div>
-        </header>
+        <header class="branch-heading"><h3>Attack &amp; Defense</h3></header>
         <div class="timeline">
           <article class="work" data-tone="state">
             <div class="work-meta"><time datetime="2027">2027</time><span>ICLR</span></div>
-            <div class="work-body"><h3>SEAD</h3><p class="paper-title">State Awareness Matters for Attacking and Defending Tool-Using Agents</p><p class="authors">Xinjie Shen<sup>*</sup>, Junran Wang<sup>*</sup>, Rongzhe Wei, Pan Li</p><p class="principle"><span class="paper-concept tone-state">Detect when accumulated agent actions make a later step harmful.</span></p><div class="work-links"><a href="https://openreview.net/forum?id=zk9NAM53B3">OpenReview ↗</a><a href="https://arxiv.org/abs/2609.34518">arXiv ↗</a><a href="https://github.com/EverywhereSafety/SEAD">Code &amp; Data ↗</a><a href="sead/">SEAD project page →</a></div></div>
+            <div class="work-body"><h4>SEAD</h4><p class="paper-title">State Awareness Matters for Attacking and Defending Tool-Using Agents</p><p class="authors">Xinjie Shen<sup>*</sup>, Junran Wang<sup>*</sup>, Rongzhe Wei, Pan Li</p><div class="work-links"><a href="https://openreview.net/forum?id=zk9NAM53B3">OpenReview ↗</a><a href="https://arxiv.org/abs/2609.34518">arXiv ↗</a><a href="https://github.com/EverywhereSafety/SEAD">Code ↗</a><a href="sead/">Project →</a><a href="https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B">SAGE-4B ↗</a><a href="https://huggingface.co/EverywhereSafety/SEAD-RL">SEAD-RL ↗</a><a href="https://huggingface.co/datasets/EverywhereSafety/SEAD-SFT-v1">Dataset ↗</a></div></div>
           </article>
           <article class="work" data-tone="intervene">
             <div class="work-meta"><time datetime="2026-05">2026</time><span>ICML · AI Wild</span></div>
-            <div class="work-body"><h3>TurnGate</h3><p class="paper-title">Learning When to Intervene Against Multi-Turn Malicious Intent</p><p class="authors">Xinjie Shen<sup>*</sup>, Rongzhe Wei<sup>*</sup>, Peizhi Niu<sup>*</sup>, Haoyu Wang, et al.</p><p class="principle"><span class="paper-concept tone-intervene">Learn when to intervene before multi-turn intent becomes actionable harm.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2605.05630">Paper ↗</a><a href="https://github.com/EverywhereSafety/TurnGate">Code &amp; Data ↗</a><a href="https://everywheresafety.github.io/turngate/">Project Website →</a></div></div>
+            <div class="work-body"><h4>TurnGate</h4><p class="paper-title">Learning When to Intervene Against Multi-Turn Malicious Intent</p><p class="authors">Xinjie Shen<sup>*</sup>, Rongzhe Wei<sup>*</sup>, Peizhi Niu<sup>*</sup>, Haoyu Wang, et al.</p><div class="work-links"><a href="https://arxiv.org/abs/2605.05630">Paper ↗</a><a href="https://github.com/EverywhereSafety/TurnGate">Code ↗</a><a href="https://everywheresafety.github.io/turngate/">Project →</a><a href="https://huggingface.co/Graph-COM/TurnGate-0.1">Model ↗</a><a href="https://huggingface.co/datasets/Graph-COM/MTID">Dataset ↗</a></div></div>
           </article>
           <article class="work" data-tone="attack">
             <div class="work-meta"><time datetime="2025-12">2025</time><span>ICML</span></div>
-            <div class="work-body"><h3>CKA-Agent</h3><p class="paper-title">Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search</p><p class="authors">Rongzhe Wei<sup>*</sup>, Peizhi Niu<sup>*</sup>, Xinjie Shen<sup>*</sup>, Tony Tu, et al.</p><p class="principle"><span class="paper-concept tone-attack">Adaptively weave harmless-looking prompts into a harmful objective.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2512.01353">Paper ↗</a><a href="https://github.com/EverywhereSafety/CKA-Agent">Code &amp; Data ↗</a><a href="https://everywheresafety.github.io/cka-agent/">Project Website →</a></div></div>
+            <div class="work-body"><h4>CKA-Agent</h4><p class="paper-title">Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search</p><p class="authors">Rongzhe Wei<sup>*</sup>, Peizhi Niu<sup>*</sup>, Xinjie Shen<sup>*</sup>, Tony Tu, et al.</p><div class="work-links"><a href="https://arxiv.org/abs/2512.01353">Paper ↗</a><a href="https://github.com/EverywhereSafety/CKA-Agent">Code ↗</a><a href="https://everywheresafety.github.io/cka-agent/">Project →</a></div></div>
           </article>
         </div>
       </article>
 
       <article class="research-branch">
-        <header class="branch-heading">
-          <span>02</span>
-          <div><h2>Physical Privacy</h2><p>As LLMs become the brains of embodied agents, we study whether they can <span class="concept tone-context">recognize privacy from physical and social context</span> and <span class="concept tone-embodied">turn that understanding into safe actions</span>.</p></div>
-        </header>
+        <header class="branch-heading"><h3>Physical Privacy</h3></header>
         <div class="timeline">
           <article class="work" data-tone="embodied">
             <div class="work-meta"><time datetime="2026-05">2026</time><span>NeurIPS</span></div>
-            <div class="work-body"><h3>ImmersedPrivacy</h3><p class="paper-title">How Far Are VLMs from Privacy Awareness in the Physical World?</p><p class="authors">Junran Wang<sup>*</sup>, Xinjie Shen<sup>*</sup>, Zehao Jin<sup>*</sup>, Pan Li</p><p class="principle"><span class="paper-concept tone-embodied">Test whether VLMs turn multimodal privacy cues into safe actions.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2605.05340">Paper ↗</a><a href="https://github.com/EverywhereSafety/ImmersedPrivacy">Code &amp; Data ↗</a><a href="https://everywheresafety.github.io/immerse-privacy/">Project Website →</a></div></div>
+            <div class="work-body"><h4>ImmersedPrivacy</h4><p class="paper-title">How Far Are VLMs from Privacy Awareness in the Physical World?</p><p class="authors">Junran Wang<sup>*</sup>, Xinjie Shen<sup>*</sup>, Zehao Jin<sup>*</sup>, Pan Li</p><div class="work-links"><a href="https://arxiv.org/abs/2605.05340">Paper ↗</a><a href="https://github.com/EverywhereSafety/ImmersedPrivacy">Code ↗</a><a href="https://everywheresafety.github.io/immerse-privacy/">Project →</a></div></div>
           </article>
           <article class="work" data-tone="context">
             <div class="work-meta"><time datetime="2026">2026</time><span>ICLR</span></div>
-            <div class="work-body"><h3>EAPrivacy</h3><p class="paper-title">Measuring Physical-World Privacy Awareness of Large Language Models</p><p class="authors">Xinjie Shen, Mufei Li, Pan Li</p><p class="principle"><span class="paper-concept tone-context">Measure privacy reasoning across physical, task, and social context.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2510.02356">Paper ↗</a><a href="https://github.com/EverywhereSafety/EAPrivacy">Code &amp; Data ↗</a><a href="https://everywheresafety.github.io/ea-privacy/">Project Website →</a></div></div>
+            <div class="work-body"><h4>EAPrivacy</h4><p class="paper-title">Measuring Physical-World Privacy Awareness of Large Language Models</p><p class="authors">Xinjie Shen, Mufei Li, Pan Li</p><div class="work-links"><a href="https://arxiv.org/abs/2510.02356">Paper ↗</a><a href="https://github.com/EverywhereSafety/EAPrivacy">Code ↗</a><a href="https://everywheresafety.github.io/ea-privacy/">Project →</a></div></div>
           </article>
         </div>
       </article>
 
       <article class="research-branch">
-        <header class="branch-heading">
-          <span>03</span>
-          <div><h2>Long-Horizon Agents</h2><p>We <span class="concept tone-evaluate">evaluate what agents can sustain over long horizons</span> and <span class="concept tone-train">scale agentic RL training with verifiable rewards</span>.</p></div>
-        </header>
+        <header class="branch-heading"><h3>Long-Horizon Agents</h3></header>
         <div class="timeline">
           <article class="work" data-tone="train">
             <div class="work-meta"><time datetime="2026-11-09">Nov 2026</time><span>Preprint</span></div>
-            <div class="work-body"><h3>Shortcuts &amp; Boundaries</h3><p class="paper-title">Verifiable RL Misalignment and Contextual Safety Learning</p><p class="authors">Xinjie Shen</p><p class="principle"><span class="paper-concept tone-train">Study how task-reward RL acquires contextual violations, and learn useful safety from verifiable feedback.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2611.12865">Paper ↗</a><a href="https://xinjie-shen.com/post/rlmisalignment/">Interactive Blog →</a></div></div>
+            <div class="work-body"><h4>Shortcuts &amp; Boundaries</h4><p class="paper-title">Verifiable RL Misalignment and Contextual Safety Learning</p><p class="authors">Xinjie Shen</p><div class="work-links"><a href="https://arxiv.org/abs/2611.12865">Paper ↗</a><a href="https://xinjie-shen.com/post/rlmisalignment/">Interactive Blog →</a></div></div>
           </article>
           <article class="work" data-tone="train">
             <div class="work-meta"><time datetime="2026-09">Sep 2026</time><span>Qwen Technical Report</span></div>
-            <div class="work-body"><h3>VHD-Play</h3><p class="paper-title">Generating Agentic RL Environments from Solved Mechanisms</p><p class="authors">Xinjie Shen, Wei Fan, Xudong Guo, Jianhong Tu, et al.</p><p class="principle"><span class="paper-concept tone-train">Scale agentic RL training through environments with verifiable rewards.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2609.27321v1">Paper ↗</a></div></div>
+            <div class="work-body"><h4>VHD-Play</h4><p class="paper-title">Generating Agentic RL Environments from Solved Mechanisms</p><p class="authors">Xinjie Shen, Wei Fan, Xudong Guo, Jianhong Tu, et al.</p><div class="work-links"><a href="https://arxiv.org/abs/2609.27321v1">Paper ↗</a></div></div>
           </article>
           <article class="work" data-tone="train">
             <div class="work-meta"><span>Open-source tools</span></div>
-            <div class="work-body"><h3>Murdoku Lab &amp; Agent Horizon</h3><p class="paper-title">Playable puzzles and long-horizon agentic RL infrastructure</p><p class="principle"><span class="paper-concept tone-train">Create semantically diverse worlds with gold rewards, then train agents to solve them.</span></p><div class="work-links"><a href="murdoku/play/">Play Murdoku →</a><a href="murdoku/">Murdoku Lab →</a><a href="agent-horizon/">Agent Horizon →</a><a href="blog/murdoku-as-vhd/">Blog →</a></div></div>
+            <div class="work-body"><h4>Murdoku Lab &amp; Agent Horizon</h4><p class="paper-title">Playable puzzles and long-horizon agentic RL infrastructure</p><div class="work-links"><a href="murdoku/play/">Play Murdoku →</a><a href="murdoku/">Murdoku Lab →</a><a href="agent-horizon/">Agent Horizon →</a><a href="https://huggingface.co/EverywhereSafety/murdoku-detective-4b">Model ↗</a><a href="https://huggingface.co/datasets/EverywhereSafety/murdoku-lab">Dataset ↗</a></div></div>
           </article>
           <article class="work" data-tone="evaluate">
             <div class="work-meta"><time datetime="2026-08">Aug 2026</time><span>Qwen Technical Report</span></div>
-            <div class="work-body"><h3>E-CommerceBench</h3><p class="paper-title">Evaluating LLM Agents on Long-Horizon Autonomous Business Operation</p><p class="authors">Wei Fan<sup>*</sup>, Xinjie Shen<sup>*</sup>, Xudong Guo, Jianhong Tu, et al.</p><p class="principle"><span class="paper-concept tone-evaluate">Measure long-horizon capability through sustained autonomous operation.</span></p><div class="work-links"><a href="https://arxiv.org/abs/2608.30730">Paper ↗</a><a href="https://github.com/EverywhereSafety/E-CommerceBench">Code &amp; Data ↗</a><a href="https://ecbench.github.io/">Project Website ↗</a></div></div>
+            <div class="work-body"><h4>E-CommerceBench</h4><p class="paper-title">Evaluating LLM Agents on Long-Horizon Autonomous Business Operation</p><p class="authors">Wei Fan<sup>*</sup>, Xinjie Shen<sup>*</sup>, Xudong Guo, Jianhong Tu, et al.</p><div class="work-links"><a href="https://arxiv.org/abs/2608.30730">Paper ↗</a><a href="https://github.com/EverywhereSafety/E-CommerceBench">Code ↗</a><a href="https://ecbench.github.io/">Project ↗</a></div></div>
           </article>
         </div>
       </article>
@@ -135,7 +122,7 @@
 
       <p class="equal-note"><sup>*</sup> Equal contribution.</p>
     </section>
-<section id="videos" class="research-videos" aria-labelledby="videos-title"><div class="research-videos-heading"><h2 id="videos-title">Research in motion.</h2><a href="https://www.youtube.com/channel/UCbXSlHE4YvJx7P4ocvwhQQg" target="_blank" rel="noopener">YouTube channel ↗</a></div><p>Short visual explainers, from the core question to the research idea.</p><div class="video-gallery"><article class="video-card"><a class="video-cover" href="https://www.youtube.com/watch?v=oVsVQjsgr3c" target="_blank" rel="noopener" aria-label="Watch SEAD on YouTube"><img src="assets/videos/sead.jpg" alt="SEAD video cover" width="1280" height="720" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">4:52</span></a><div class="video-copy"><h3><a href="https://www.youtube.com/watch?v=oVsVQjsgr3c" target="_blank" rel="noopener">SEAD ↗</a></h3><p>State-grounded attacks and defenses for tool-using agents.</p></div></article>
+<section id="videos" class="research-videos" aria-labelledby="videos-title"><div class="research-videos-heading"><h2 id="videos-title">Videos</h2><a href="https://www.youtube.com/channel/UCbXSlHE4YvJx7P4ocvwhQQg" target="_blank" rel="noopener">YouTube channel ↗</a></div><div class="video-gallery"><article class="video-card"><a class="video-cover" href="https://www.youtube.com/watch?v=oVsVQjsgr3c" target="_blank" rel="noopener" aria-label="Watch SEAD on YouTube"><img src="assets/videos/sead.jpg" alt="SEAD video cover" width="1280" height="720" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">4:52</span></a><div class="video-copy"><h3><a href="https://www.youtube.com/watch?v=oVsVQjsgr3c" target="_blank" rel="noopener">SEAD ↗</a></h3><p>State-grounded attacks and defenses for tool-using agents.</p></div></article>
 <article class="video-card"><a class="video-cover" href="https://www.youtube.com/watch?v=GqC_OM0S0_k" target="_blank" rel="noopener" aria-label="Watch TurnGate on YouTube"><img src="assets/videos/turngate.jpg" alt="TurnGate video cover" width="1280" height="720" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">4:10</span></a><div class="video-copy"><h3><a href="https://www.youtube.com/watch?v=GqC_OM0S0_k" target="_blank" rel="noopener">TurnGate ↗</a></h3><p>Why the timing of safety intervention matters.</p></div></article>
 <article class="video-card"><a class="video-cover" href="https://www.youtube.com/watch?v=XdL4yHHt7aA" target="_blank" rel="noopener" aria-label="Watch The Trojan Knowledge on YouTube"><img src="assets/videos/cka-agent.jpg" alt="The Trojan Knowledge video cover" width="1280" height="720" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">4:47</span></a><div class="video-copy"><h3><a href="https://www.youtube.com/watch?v=XdL4yHHt7aA" target="_blank" rel="noopener">The Trojan Knowledge ↗</a></h3><p>When harmless pieces connect across a conversation.</p></div></article>
 <article class="video-card"><a class="video-cover" href="https://www.youtube.com/watch?v=f8NZ4bcyhLU" target="_blank" rel="noopener" aria-label="Watch Physical privacy on YouTube"><img src="assets/videos/physical-privacy.jpg" alt="Physical privacy video cover" width="1280" height="720" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">4:49</span></a><div class="video-copy"><h3><a href="https://www.youtube.com/watch?v=f8NZ4bcyhLU" target="_blank" rel="noopener">Physical privacy ↗</a></h3><p>From recognizing privacy to acting on it.</p></div></article>
@@ -144,7 +131,7 @@
 </div></section>
   </main>
 
-  <footer><div><a class="brand" href="./">Everywhere Safety<span>.</span></a><p>Safety and privacy for AI in everyday life.</p></div><div class="footer-links"><a href="#research">Research</a><a href="blog/">Blog</a><a href="https://github.com/EverywhereSafety">GitHub ↗</a></div></footer>
+  <footer><div><a class="brand" href="./">Everywhere Safety<span>.</span></a></div><div class="footer-links"><a href="#research">Research</a><a href="blog/">Blog</a><a href="https://github.com/EverywhereSafety">GitHub ↗</a><a href="https://huggingface.co/EverywhereSafety">Hugging Face ↗</a></div></footer>
 <script src="assets/research-videos.js" defer></script>
 </body>
 </html>

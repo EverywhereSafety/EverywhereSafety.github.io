@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="styles.css?v=20261223-citations">
+  <link rel="stylesheet" href="styles.css?v=20261223-resources">
   <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@graph": [
@@ -143,17 +143,17 @@
   <main>
     <section class="hero sead-hero">
       <div class="hero-copy">
-        <p class="eyebrow">Accepted at ICLR 2027</p>
+        <p class="eyebrow">ICLR 2027</p>
         <h1>SEAD: <span class="title-accent">State Awareness</span> Matters for Attacking and Defending <span class="tool-using">Tool-Using</span> Agents</h1>
         <p class="byline"><span>Xinjie Shen<sup>*</sup>, Junran Wang<sup>*</sup>,</span> <span>Rongzhe Wei, Pan Li</span></p>
         <p class="affil">Georgia Institute of Technology · <sup>*</sup>Equal contribution</p>
-        <p class="hero-summary"><strong>A tool call’s safety depends on the environment state.</strong> SEAD studies how DART adapts to execution feedback and how SAGE uses read-only state checks to decide whether an action should proceed.</p>
+        <p class="hero-summary"><strong>A tool call’s safety depends on the environment state.</strong> SAGE checks that state before execution.</p>
         <div class="hero-actions">
-          <a class="button primary" href="https://arxiv.org/abs/2609.34518">Read paper ↗</a>
+          <a class="button primary" href="https://arxiv.org/abs/2609.34518">Paper ↗</a>
           <a class="button" href="https://openreview.net/forum?id=zk9NAM53B3">OpenReview ↗</a>
           <a class="button" href="https://github.com/EverywhereSafety/SEAD">Code ↗</a>
           <a class="button" href="https://huggingface.co/datasets/EverywhereSafety/SEAD-SFT-v1">Dataset ↗</a>
-          <a class="button" href="#citation">BibTeX</a>
+          <a class="button" href="https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B">Hugging Face ↗</a>
         </div>
       </div>
       <aside class="headline-results" aria-labelledby="headline-results-title">
@@ -385,13 +385,15 @@
     </section>
 
     <section class="block" id="resources" aria-labelledby="resources-title">
-      <h2 id="resources-title">Paper, code, and data.</h2>
+      <h2 id="resources-title">Resources</h2>
       <div class="resources">
-        <a class="resource" href="https://arxiv.org/abs/2609.34518"><span>Paper</span><strong>arXiv:2609.34518</strong><em>Full method, metrics, appendix, and case studies ↗</em></a>
-        <a class="resource" href="https://github.com/EverywhereSafety/SEAD"><span>Code</span><strong>EverywhereSafety/SEAD</strong><em>DART, SAGE, environments, and evaluation runtime ↗</em></a>
-        <a class="resource" href="https://huggingface.co/datasets/EverywhereSafety/SEAD-SFT-v1"><span>Dataset</span><strong>SEAD-SFT-v1</strong><em>7,407 train / 131 validation SAGE defender traces with read-only investigation steps ↗</em></a>
+        <a class="resource" href="https://arxiv.org/pdf/2609.34518">Paper PDF ↗</a>
+        <a class="resource" href="https://github.com/EverywhereSafety/SEAD">GitHub ↗</a>
+        <a class="resource" href="https://huggingface.co/datasets/EverywhereSafety/SEAD-SFT-v1">SEAD-SFT-v1 dataset ↗</a>
+        <a class="resource" href="https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B">SAGE-4B weights ↗</a>
+        <a class="resource" href="https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B-FP8">SAGE-4B FP8 weights ↗</a>
+        <a class="resource" href="https://huggingface.co/EverywhereSafety/SEAD-RL">SEAD-RL weights ↗</a>
       </div>
-      <p class="resource-links"><a href="https://arxiv.org/pdf/2609.34518">Download the arXiv PDF ↗</a> · <a href="https://huggingface.co/EverywhereSafety/SEAD-SAGE-4B">SAGE-4B weights ↗</a></p>
     </section>
 
     <section class="block" id="built-on" aria-labelledby="built-on-title">
@@ -462,23 +464,19 @@
     <section class="es-entry" aria-labelledby="es-title">
       <div class="es-copy">
         <img src="../assets/everywhere-safety-mark-white.png" alt="" width="62" height="40">
-        <div>
-          <p class="es-kicker">Part of Everywhere Safety · Attack &amp; Defense</p>
-          <h2 id="es-title">Safe intelligence, wherever it acts.</h2>
-          <p>SEAD sits alongside our other work on adaptive attacks and correctly timed intervention.</p>
-        </div>
+        <h2 id="es-title">Everywhere Safety</h2>
       </div>
       <div class="es-links">
-        <a href="../turngate/"><strong>TurnGate</strong><span>Learning when to intervene against multi-turn malicious intent</span></a>
-        <a href="../cka-agent/"><strong>CKA-Agent</strong><span>Bypassing guardrails via harmless prompt weaving and adaptive tree search</span></a>
-        <a href="../" class="es-home"><strong>All Everywhere Safety research →</strong></a>
+        <a href="../turngate/">TurnGate →</a>
+        <a href="../cka-agent/">CKA-Agent →</a>
+        <a href="../" class="es-home">All research →</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div><a class="brand" href="../">Everywhere Safety<span>.</span></a><p>Safety, privacy, and long-horizon agents.</p></div>
-    <div class="footer-links"><a href="../#research">Research</a><a href="../blog/">Blog</a><a href="https://github.com/EverywhereSafety">GitHub ↗</a></div>
+    <div><a class="brand" href="../">Everywhere Safety<span>.</span></a></div>
+    <div class="footer-links"><a href="../#research">Research</a><a href="../blog/">Blog</a><a href="https://github.com/EverywhereSafety">GitHub ↗</a><a href="https://huggingface.co/EverywhereSafety">Hugging Face ↗</a></div>
   </footer>
 
   <div class="tip" id="tip" role="tooltip" hidden></div>
