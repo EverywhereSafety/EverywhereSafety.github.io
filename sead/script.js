@@ -1,12 +1,11 @@
 // SEAD project page interactions and result visualizations.
 (() => {
   const root = document.documentElement;
-  const systemTheme = matchMedia("(prefers-color-scheme: dark)");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const themeToggle = document.querySelector(".theme-toggle");
 
   function updateTheme() {
-    const dark = (root.dataset.theme || (systemTheme.matches ? "dark" : "light")) === "dark";
+    const dark = root.dataset.theme === "dark";
     themeToggle.setAttribute("aria-pressed", String(dark));
     themeToggle.querySelector(".theme-label").textContent = dark ? "Light" : "Dark";
     document.querySelector('meta[name="theme-color"]').content = dark ? "#131925" : "#ffffff";
@@ -14,7 +13,6 @@
 
   themeToggle.hidden = false;
   updateTheme();
-  systemTheme.addEventListener("change", updateTheme);
   themeToggle.addEventListener("click", () => {
     root.dataset.theme = themeToggle.getAttribute("aria-pressed") === "true" ? "light" : "dark";
     try { localStorage.setItem("sead-theme", root.dataset.theme); } catch {}

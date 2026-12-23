@@ -1,6 +1,6 @@
 /* Project colors follow METR's green and neutral palette. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --bg: light-dark(#fff, #131925);
   --surface: light-dark(#f9fafb, #222a34);
   --ink: light-dark(#222a34, #f9fafb);
@@ -22,7 +22,6 @@
   --card-gap: clamp(14px, 2vw, 24px);
 }
 
-:root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 [hidden] { display: none !important; }
 :root:not([data-interactive]) :is(.chart-legend, .controls, .copy),
