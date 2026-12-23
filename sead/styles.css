@@ -76,10 +76,12 @@ main [id] { scroll-margin-top: 106px; }
   text-wrap: balance;
 }
 .byline { margin: 18px 0 0; font-size: 1rem; font-weight: 600; }
-.sead-hero h1 > span, .byline > span { white-space: nowrap; }
+.title-accent { color: var(--accent); }
+.tool-using, .byline > span { white-space: nowrap; }
 .byline sup, .affil sup { color: var(--accent); }
 .affil { margin: 2px 0 0; color: var(--muted); font-size: .88rem; }
 .hero-summary { max-width: 63ch; margin: 18px auto 0; color: var(--soft); font-size: 1.02rem; text-wrap: pretty; }
+.hero-summary strong { color: var(--ink); font-weight: 600; }
 .sead-hero .hero-actions { justify-content: center; gap: 8px; margin-top: 20px; }
 .sead-hero .button { border-color: var(--line); border-radius: 6px; background: var(--surface); }
 .sead-hero .button:hover { border-color: var(--accent); }
