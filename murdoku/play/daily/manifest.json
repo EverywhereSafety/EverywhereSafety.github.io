@@ -1926,6 +1926,32 @@
    "content_hash": "31254b6fc97de36d",
    "thumb": "daily-74.thumb.svg",
    "url": "daily-74.json"
+  },
+  {
+   "n": 75,
+   "id": "daily-75",
+   "date": "2026-12-25",
+   "weekday": "friday",
+   "special": "Christmas Day",
+   "title": "Murder Under the Mistletoe",
+   "blurb": "Snow on the peaks, carols by the fire and one gift that nobody wanted to unwrap.",
+   "setting": {
+    "id": "chalet",
+    "name": "Edelweiss Lodge"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     8,
+     15
+    ]
+   },
+   "accent": "#a23b2c",
+   "content_hash": "d89eec7298d4e12a",
+   "thumb": "daily-75.thumb.svg",
+   "url": "daily-75.json"
   }
  ]
 }
