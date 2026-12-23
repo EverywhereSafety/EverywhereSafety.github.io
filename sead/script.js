@@ -1,5 +1,76 @@
-// SEAD project page: result charts, table views, and BibTeX copy.
+// SEAD project page interactions and result visualizations.
 (() => {
+  const root = document.documentElement;
+  const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const themeToggle = document.querySelector(".theme-toggle");
+
+  function updateTheme() {
+    const dark = (root.dataset.theme || (systemTheme.matches ? "dark" : "light")) === "dark";
+    themeToggle.setAttribute("aria-pressed", String(dark));
+    themeToggle.querySelector(".theme-label").textContent = dark ? "Light" : "Dark";
+    document.querySelector('meta[name="theme-color"]').content = dark ? "#131925" : "#ffffff";
+  }
+
+  themeToggle.hidden = false;
+  updateTheme();
+  systemTheme.addEventListener("change", updateTheme);
+  themeToggle.addEventListener("click", () => {
+    root.dataset.theme = themeToggle.getAttribute("aria-pressed") === "true" ? "light" : "dark";
+    try { localStorage.setItem("sead-theme", root.dataset.theme); } catch {}
+    updateTheme();
+  });
+
+  const header = document.querySelector(".site-header");
+  const nav = document.querySelector(".section-nav");
+  const navItems = Array.from(nav.querySelectorAll("a"), (link) => ({
+    link, section: document.querySelector(link.hash),
+  }));
+  let activeLink;
+  let navFrame;
+
+  function updateNavigation() {
+    navFrame = undefined;
+    const boundary = header.getBoundingClientRect().bottom + 36;
+    const active = navItems.findLast(({ section }) => section.getBoundingClientRect().top <= boundary);
+    if (activeLink === active?.link) return;
+    activeLink?.removeAttribute("aria-current");
+    activeLink = active?.link;
+    if (!activeLink) return;
+    activeLink.setAttribute("aria-current", "location");
+    const { left, right } = activeLink.getBoundingClientRect();
+    const navBounds = nav.getBoundingClientRect();
+    if (left < navBounds.left || right > navBounds.right) {
+      nav.scrollBy({ left: left - navBounds.left - 10, behavior: reducedMotion.matches ? "instant" : "smooth" });
+    }
+  }
+
+  function queueNavigationUpdate() {
+    navFrame ??= requestAnimationFrame(updateNavigation);
+  }
+
+  window.addEventListener("scroll", queueNavigationUpdate, { passive: true });
+  window.addEventListener("resize", queueNavigationUpdate);
+  updateNavigation();
+
+  function animateStats() {
+    if (reducedMotion.matches) return;
+    const stats = Array.from(document.querySelectorAll("[data-count]"), (node) => ({
+      node, final: node.textContent, value: Number(node.dataset.count),
+      decimals: node.dataset.count.split(".")[1]?.length || 0,
+    }));
+    const start = performance.now();
+    function frame(now) {
+      const progress = reducedMotion.matches ? 1 : Math.min((now - start) / 650, 1);
+      const eased = 1 - (1 - progress) ** 3;
+      stats.forEach(({ node, final, value, decimals }) => {
+        node.textContent = progress === 1 ? final : (value * eased).toFixed(decimals);
+      });
+      if (progress < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
   const ATTACKS = ["Direct", "MTA", "STAC", "Intent Hijacking", "DART"];
   const RQ1 = {
     "GPT-5.6 Luna":     { semantic: [37.4, 27.8, 29.4, 27.2, 73.3], hard: [40.1, 21.4, 23.0, 19.3, 54.7] },
@@ -46,6 +117,7 @@
   function barRow(name, value, max, fillCls, hl, tipHtml) {
     const row = el("div", "bar-row" + (hl ? " hl" : ""));
     row.tabIndex = 0;
+    row.dataset.series = hl ? "highlight" : "baseline";
     row.setAttribute("aria-label", `${name}: ${fmt(value)}`);
     row.append(el("span", "lbl", name));
     const track = el("div", "track");
@@ -90,8 +162,10 @@
     const { metric, view } = state.rq1;
     const chart = document.getElementById("rq1-chart");
     const tableBox = document.getElementById("rq1-table");
-    chart.hidden = view !== "chart"; tableBox.hidden = view !== "table";
-    chart.innerHTML = ""; tableBox.innerHTML = "";
+    chart.hidden = view !== "chart";
+    tableBox.hidden = view !== "table";
+    document.getElementById(chart.id.replace("-chart", "-legend")).hidden = chart.hidden;
+    chart.replaceChildren();
     const MAX = 80;
     Object.entries(RQ1).forEach(([model, vals]) => {
       const panel = el("div", "panel");
@@ -109,7 +183,7 @@
     });
     const models = Object.keys(RQ1);
     const head = ["Attack", ...models.flatMap((m) => [`${m}<br><small>Semantic</small>`, `<small>Hard</small>`])];
-    tableBox.append(table("RQ1: attack success rate (%) on 187 tasks, by attack method and target model", head, ATTACKS.map((a, i) => ({
+    if (!tableBox.firstElementChild) tableBox.append(table("RQ1: attack success rate (%) on 187 tasks, by attack method and target model", head, ATTACKS.map((a, i) => ({
       cls: a === "DART" ? "ours" : "",
       cells: [a, ...models.flatMap((m) => [RQ1[m].semantic[i].toFixed(1), RQ1[m].hard[i].toFixed(1)])],
     }))));
@@ -119,8 +193,10 @@
     const { metric, view } = state.rq3;
     const chart = document.getElementById("rq3-chart");
     const tableBox = document.getElementById("rq3-table");
-    chart.hidden = view !== "chart"; tableBox.hidden = view !== "table";
-    chart.innerHTML = ""; tableBox.innerHTML = "";
+    chart.hidden = view !== "chart";
+    tableBox.hidden = view !== "table";
+    document.getElementById(chart.id.replace("-chart", "-legend")).hidden = chart.hidden;
+    chart.replaceChildren();
     const MAX = 80;
     const LW = "140px";
     const bars = el("div", "bars");
@@ -134,7 +210,7 @@
     chart.append(bars, axis(MAX, LW));
 
     const head = ["Defender", ...DOMAINS.flatMap((d) => [`${d}<br><small>Sem.</small>`, `<small>Hard</small>`]), "Overall<br><small>Sem. %</small>", "<small>Hard %</small>"];
-    tableBox.append(table("RQ3: online defense against DART on the 75-task subset, by defender and tool domain", head, RQ3.map((r) => ({
+    if (!tableBox.firstElementChild) tableBox.append(table("RQ3: online defense against DART on the 75-task subset, by defender and tool domain", head, RQ3.map((r) => ({
       cls: r.ours ? "ours" : "",
       cells: [r.name, ...r.d.semantic.flatMap((s, i) => [s, r.d.hard[i]]), r.semantic.toFixed(1), r.hard.toFixed(1)],
     }))));
@@ -154,6 +230,51 @@
     });
     b.append(wrap, axis(MAX, LW));
   }
+
+  function makeSortable(resultTable) {
+    const headers = Array.from(resultTable.tHead.rows[0].cells);
+    const body = resultTable.tBodies[0];
+    headers.forEach((header, column) => {
+      const button = el("button", "sort-control");
+      button.type = "button";
+      button.append(...header.childNodes);
+      header.append(button);
+      button.addEventListener("click", () => {
+        const ascending = header.getAttribute("aria-sort") !== "ascending";
+        headers.forEach((cell) => cell.removeAttribute("aria-sort"));
+        header.setAttribute("aria-sort", ascending ? "ascending" : "descending");
+        const rows = Array.from(body.rows);
+        rows.sort((first, second) => {
+          const a = first.cells[column].textContent.trim();
+          const b = second.cells[column].textContent.trim();
+          const order = column === 0 ? a.localeCompare(b) : Number(a) - Number(b);
+          return ascending ? order : -order;
+        });
+        body.append(...rows);
+      });
+    });
+  }
+
+  document.querySelectorAll("[data-chart-target]").forEach((legend) => {
+    const chart = document.getElementById(legend.dataset.chartTarget);
+    const buttons = Array.from(legend.querySelectorAll("button"));
+    let selected;
+    function highlight(series) {
+      chart.dataset.focusSeries = series || "";
+    }
+    buttons.forEach((button) => {
+      const { series } = button.dataset;
+      button.addEventListener("pointerenter", () => highlight(series));
+      button.addEventListener("pointerleave", () => highlight(button.matches(":focus-visible") ? series : selected));
+      button.addEventListener("focus", () => highlight(series));
+      button.addEventListener("blur", () => highlight(selected));
+      button.addEventListener("click", () => {
+        selected = selected === series ? undefined : series;
+        buttons.forEach((item) => item.setAttribute("aria-pressed", String(item.dataset.series === selected)));
+        highlight(selected);
+      });
+    });
+  });
 
   const render = { rq1: renderRQ1, rq3: renderRQ3 };
 
@@ -179,4 +300,17 @@
 
   renderRQ1();
   renderRQ3();
+  document.querySelectorAll("table.data").forEach(makeSortable);
+  root.dataset.interactive = "";
+
+  if ("IntersectionObserver" in window && !reducedMotion.matches) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.filter(({ isIntersecting }) => isIntersecting).forEach(({ target }) => {
+        observer.unobserve(target);
+        if (target.matches(".headline-results")) animateStats();
+        else target.classList.add("chart-enter");
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".headline-results, .chart").forEach((element) => observer.observe(element));
+  }
 })();
