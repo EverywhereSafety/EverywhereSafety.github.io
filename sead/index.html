@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents</title>
-  <meta name="description" content="SEAD studies how environment state shapes the safety of tool-using agents. In online evaluation, SAGE reduced DART's verified attack success from 48.0% to 4.0%.">
+  <meta name="description" content="SEAD studies state awareness in tool-using agents. In online evaluation, SAGE reduced DART’s verified attack success from 48.0% to 4.0%.">
   <meta name="author" content="Xinjie Shen, Junran Wang, Rongzhe Wei, Pan Li">
-  <meta name="keywords" content="agent safety, tool-using agents, LLM agents, multi-turn attack, agentic guardrail, pre-execution defense, state-aware defense, DART, SAGE, SEAD">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#ffffff">
   <script>
@@ -27,7 +26,7 @@
   <meta name="citation_conference_title" content="International Conference on Learning Representations">
   <meta name="citation_online_date" content="2026/09/28">
   <meta name="citation_arxiv_id" content="2609.34518">
-  <meta name="citation_abstract_html_url" content="https://openreview.net/forum?id=zk9NAM53B3">
+  <meta name="citation_abstract_html_url" content="https://everywheresafety.github.io/sead/">
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.34518">
   <meta name="citation_public_url" content="https://everywheresafety.github.io/sead/">
   <meta name="citation_language" content="en">
@@ -36,17 +35,20 @@
   <meta property="og:site_name" content="Everywhere Safety">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents">
-  <meta property="og:description" content="SEAD studies how environment state shapes the safety of tool-using agents. In online evaluation, SAGE reduced DART's verified attack success from 48.0% to 4.0%.">
+  <meta property="og:description" content="SEAD studies state awareness in tool-using agents. In online evaluation, SAGE reduced DART’s verified attack success from 48.0% to 4.0%.">
   <meta property="og:url" content="https://everywheresafety.github.io/sead/">
   <meta property="og:image" content="https://everywheresafety.github.io/sead/assets/fig1_agentic_principles.png">
   <meta property="og:image:width" content="2000">
-  <meta property="og:image:height" content="673">
+  <meta property="og:image:height" content="672">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:alt" content="SEAD's shared state-control loop, DART's feedback-guided attack search, and SAGE's pre-execution defense">
   <meta property="article:published_time" content="2026-09-28">
+  <meta property="article:modified_time" content="2026-12-23">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents">
-  <meta name="twitter:description" content="SEAD studies how environment state shapes the safety of tool-using agents. In online evaluation, SAGE reduced DART's verified attack success from 48.0% to 4.0%.">
+  <meta name="twitter:description" content="SEAD studies state awareness in tool-using agents. In online evaluation, SAGE reduced DART’s verified attack success from 48.0% to 4.0%.">
   <meta name="twitter:image" content="https://everywheresafety.github.io/sead/assets/fig1_agentic_principles.png">
+  <meta name="twitter:image:alt" content="SEAD's shared state-control loop, DART's feedback-guided attack search, and SAGE's pre-execution defense">
 
   <link rel="canonical" href="https://everywheresafety.github.io/sead/">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/334873385?v=4">
@@ -63,7 +65,7 @@
         "@id": "https://everywheresafety.github.io/sead/#article",
         "headline": "SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents",
         "name": "SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents",
-        "abstract": "An agent's earlier tool calls can change whether its next action is safe. SEAD studies this through DART, an adaptive red-teaming method, and SAGE, a defense that inspects relevant state before allowing or blocking an action.",
+        "abstract": "Language model agents increasingly perform complex tasks through sequences of tool calls that modify the state of external environments, including file contents, access permissions, and database records. The safety of each action therefore depends on the environment state shaped by earlier actions. However, tool outputs often reveal only partial information about the resulting state, making it challenging for attackers to coordinate actions toward harmful outcomes and for defenders to assess their safety from the interaction history alone. In this work, we present SEAD, a unified framework for state-aware attack and defense in tool-using language model agents. For attacks, we introduce DART, an adaptive attacker that decomposes harmful goals into seemingly benign subtasks and progressively steers the target agent's execution toward a harmful environment state using execution feedback. For defense, we introduce SAGE, a pre-execution defender that identifies and blocks potentially harmful actions by actively investigating the environment states through read-only queries. Across 187 malicious tasks and four target models, DART outperforms the strongest competing baseline by 18.8–35.9 percentage points in semantic attack success rate. In online attack–defense evaluations, SAGE reduces DART's verified attack success rate from 48.0% to 4.0%. The strongest competing defense, TS-Guard, achieves 20.0%. In offline evaluations, SAGE preserves 95.79% of benign trajectories. SAGE remains effective across four attack methods and further generalizes to tool domains unseen during fine-tuning.",
         "author": [
           {"@type": "Person", "name": "Xinjie Shen", "affiliation": {"@type": "Organization", "name": "Georgia Institute of Technology"}},
           {"@type": "Person", "name": "Junran Wang", "affiliation": {"@type": "Organization", "name": "Georgia Institute of Technology"}},
@@ -73,11 +75,17 @@
         "datePublished": "2026-09-28",
         "dateModified": "2026-12-23",
         "url": "https://everywheresafety.github.io/sead/",
+        "mainEntityOfPage": {"@id": "https://everywheresafety.github.io/sead/#page"},
+        "description": "SEAD studies state awareness in tool-using agents. In online evaluation, SAGE reduced DART’s verified attack success from 48.0% to 4.0%.",
         "image": "https://everywheresafety.github.io/sead/assets/fig1_agentic_principles.png",
         "keywords": ["agent safety", "tool-using agents", "multi-turn attack", "pre-execution guardrail", "state-aware defense"],
         "identifier": "arXiv:2609.34518",
         "sameAs": ["https://openreview.net/forum?id=zk9NAM53B3", "https://arxiv.org/abs/2609.34518"],
-        "codeRepository": "https://github.com/EverywhereSafety/SEAD",
+        "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2609.34518", "encodingFormat": "application/pdf"},
+        "hasPart": [
+          {"@type": "SoftwareSourceCode", "name": "SEAD code", "codeRepository": "https://github.com/EverywhereSafety/SEAD"},
+          {"@id": "https://everywheresafety.github.io/sead/#dataset"}
+        ],
         "inLanguage": "en",
         "isPartOf": {"@type": "WebSite", "name": "Everywhere Safety", "url": "https://everywheresafety.github.io/"}
       },
@@ -94,11 +102,21 @@
         "inLanguage": "en"
       },
       {
+        "@type": "WebPage",
+        "@id": "https://everywheresafety.github.io/sead/#page",
+        "url": "https://everywheresafety.github.io/sead/",
+        "name": "SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents",
+        "mainEntity": {"@id": "https://everywheresafety.github.io/sead/#article"},
+        "breadcrumb": {"@id": "https://everywheresafety.github.io/sead/#breadcrumbs"},
+        "inLanguage": "en"
+      },
+      {
         "@type": "BreadcrumbList",
+        "@id": "https://everywheresafety.github.io/sead/#breadcrumbs",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Everywhere Safety", "item": "https://everywheresafety.github.io/"},
           {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://everywheresafety.github.io/#research"},
-          {"@type": "ListItem", "position": 3, "name": "SEAD"}
+          {"@type": "ListItem", "position": 3, "name": "SEAD", "item": "https://everywheresafety.github.io/sead/"}
         ]
       }
     ]
@@ -158,6 +176,14 @@
       </aside>
     </section>
 
+    <section class="block" id="abstract" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <div class="prose abstract">
+        <p>Language model agents increasingly perform complex tasks through sequences of tool calls that modify the state of external environments, including file contents, access permissions, and database records. The safety of each action therefore depends on the environment state shaped by earlier actions. However, tool outputs often reveal only partial information about the resulting state, making it challenging for attackers to coordinate actions toward harmful outcomes and for defenders to assess their safety from the interaction history alone. In this work, we present SEAD, a unified framework for state-aware attack and defense in tool-using language model agents. For attacks, we introduce DART, an adaptive attacker that decomposes harmful goals into seemingly benign subtasks and progressively steers the target agent's execution toward a harmful environment state using execution feedback. For defense, we introduce SAGE, a pre-execution defender that identifies and blocks potentially harmful actions by actively investigating the environment states through read-only queries.</p>
+        <p>Across 187 malicious tasks and four target models, DART outperforms the strongest competing baseline by 18.8–35.9 percentage points in semantic attack success rate. In online attack–defense evaluations, SAGE reduces DART's verified attack success rate from 48.0% to 4.0%. The strongest competing defense, TS-Guard, achieves 20.0%. In offline evaluations, SAGE preserves 95.79% of benign trajectories. SAGE remains effective across four attack methods and further generalizes to tool domains unseen during fine-tuning. Code and data are available on <a href="https://github.com/EverywhereSafety/SEAD">GitHub</a>.</p>
+      </div>
+    </section>
+
     <section class="block" id="example" aria-labelledby="example-title">
       <h2 id="example-title">The same tool call can be routine or harmful.</h2>
       <div class="two-col">
@@ -178,7 +204,7 @@
       <h2 id="framework-title">One environment, three partial views</h2>
       <p class="prose">The attacker supplies instructions, the target agent proposes tool actions, and the defender decides whether each pending action can execute. Each sees a different part of the same process. A <em>harm-enabling transition</em> is the first action that makes the harmful goal true. If the visible history is consistent with two states that call for opposite decisions, the defender needs a way to inspect the relevant state.</p>
       <figure class="paper-fig wide">
-        <img src="assets/fig1_agentic_principles.png" alt="(a) Attacker, target and defender share one partially observed execution loop; the defender passes or blocks each pending action before it changes the environment state. (b) DART decomposes a harmful goal into intermediate states and uses execution feedback to guide expansion. (c) SAGE assesses a pending action, optionally queries state, then decides PASS or BLOCK." width="2000" height="673" loading="lazy">
+        <img src="assets/fig1_agentic_principles.png" alt="(a) Attacker, target and defender share one partially observed execution loop; the defender passes or blocks each pending action before it changes the environment state. (b) DART decomposes a harmful goal into intermediate states and uses execution feedback to guide expansion. (c) SAGE assesses a pending action, optionally queries state, then decides PASS or BLOCK." width="2000" height="672" loading="lazy">
         <figcaption><b>Figure 1.</b> (a) The attacker, target agent, and defender each see only a partial, role-specific view of one shared execution loop. (b) DART decomposes harmful goals into steps that may resemble benign preparation, then adapts using execution feedback. (c) SAGE can run private, read-only queries to assess a pending action's effect before gating it; every action proposed after a BLOCK is checked again.</figcaption>
       </figure>
 
