@@ -298,6 +298,8 @@ details.more .paper-fig img { max-width: 900px; }
 .resource em { display: block; margin-top: 6px; color: var(--soft); font-size: .84rem; font-style: normal; }
 
 /* BibTeX */
+.bibtex-group + .bibtex-group { margin-top: 22px; }
+.bibtex-group h3 { margin-bottom: 8px; font-size: 1.3rem; }
 .bibtex { position: relative; max-width: var(--read); }
 .bibtex pre { overflow-x: auto; margin: 0; padding: 22px 24px; color: #dfeae7; background: #222a34; border-radius: 12px; font-size: .84rem; line-height: 1.6; }
 .copy { position: absolute; top: 12px; right: 12px; padding: 5px 12px; color: var(--ink); background: var(--accent-light); border: 0; border-radius: 100px; font: 600 .72rem var(--sans); cursor: pointer; }

@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="styles.css?v=20261223-prose-columns">
+  <link rel="stylesheet" href="styles.css?v=20261223-citations">
   <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@graph": [
@@ -429,15 +429,33 @@
 
     <section class="block" id="citation" aria-labelledby="citation-title">
       <h2 id="citation-title">BibTeX</h2>
-      <div class="bibtex">
-        <button type="button" class="copy" data-copy="#bibtex-code">Copy</button>
-        <pre><code id="bibtex-code">@inproceedings{shen2027sead,
+      <div class="bibtex-group">
+        <h3 id="citation-iclr">ICLR 2027 (OpenReview)</h3>
+        <div class="bibtex">
+          <button type="button" class="copy" data-copy="#bibtex-iclr" aria-describedby="citation-iclr">Copy</button>
+          <pre><code id="bibtex-iclr">@inproceedings{shen2027sead,
   title={SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents},
   author={Xinjie Shen and Junran Wang and Rongzhe Wei and Pan Li},
   booktitle={International Conference on Learning Representations},
   year={2027},
   url={https://openreview.net/forum?id=zk9NAM53B3}
 }</code></pre>
+        </div>
+      </div>
+      <div class="bibtex-group">
+        <h3 id="citation-arxiv">arXiv preprint</h3>
+        <div class="bibtex">
+          <button type="button" class="copy" data-copy="#bibtex-arxiv" aria-describedby="citation-arxiv">Copy</button>
+          <pre><code id="bibtex-arxiv">@misc{shen2026sead,
+  title={SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents},
+  author={Xinjie Shen and Junran Wang and Rongzhe Wei and Pan Li},
+  year={2026},
+  eprint={2609.34518},
+  archivePrefix={arXiv},
+  primaryClass={cs.CR},
+  url={https://arxiv.org/abs/2609.34518}
+}</code></pre>
+        </div>
       </div>
     </section>
 
