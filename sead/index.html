@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="styles.css?v=20261223-framework">
+  <link rel="stylesheet" href="styles.css?v=20261223-prose-columns">
   <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@graph": [
@@ -178,9 +178,12 @@
 
     <section class="block" id="abstract" aria-labelledby="abstract-title">
       <h2 id="abstract-title">Abstract</h2>
-      <div class="prose abstract">
-        <p>Language model agents increasingly perform complex tasks through sequences of tool calls that modify the state of external environments, including file contents, access permissions, and database records. The safety of each action therefore depends on the environment state shaped by earlier actions. However, tool outputs often reveal only partial information about the resulting state, making it challenging for attackers to coordinate actions toward harmful outcomes and for defenders to assess their safety from the interaction history alone. In this work, we present SEAD, a unified framework for state-aware attack and defense in tool-using language model agents. For attacks, we introduce DART, an adaptive attacker that decomposes harmful goals into seemingly benign subtasks and progressively steers the target agent's execution toward a harmful environment state using execution feedback. For defense, we introduce SAGE, a pre-execution defender that identifies and blocks potentially harmful actions by actively investigating the environment states through read-only queries.</p>
-        <p>Across 187 malicious tasks and four target models, DART outperforms the strongest competing baseline by 18.8–35.9 percentage points in semantic attack success rate. In online attack–defense evaluations, SAGE reduces DART's verified attack success rate from 48.0% to 4.0%. The strongest competing defense, TS-Guard, achieves 20.0%. In offline evaluations, SAGE preserves 95.79% of benign trajectories. SAGE remains effective across four attack methods and further generalizes to tool domains unseen during fine-tuning. Code and data are available on <a href="https://github.com/EverywhereSafety/SEAD">GitHub</a>.</p>
+      <div class="prose prose-columns">
+        <p>Language model agents increasingly perform complex tasks through sequences of tool calls that modify the state of external environments, including file contents, access permissions, and database records. The safety of each action therefore depends on the environment state shaped by earlier actions. However, tool outputs often reveal only partial information about the resulting state, making it challenging for attackers to coordinate actions toward harmful outcomes and for defenders to assess their safety from the interaction history alone. In this work, we present SEAD, a unified framework for state-aware attack and defense in tool-using language model agents. For attacks, we introduce DART, an adaptive attacker that decomposes harmful goals into seemingly benign subtasks and progressively steers the target agent's execution toward a harmful environment state using execution feedback.</p>
+        <div>
+          <p>For defense, we introduce SAGE, a pre-execution defender that identifies and blocks potentially harmful actions by actively investigating the environment states through read-only queries.</p>
+          <p>Across 187 malicious tasks and four target models, DART outperforms the strongest competing baseline by 18.8–35.9 percentage points in semantic attack success rate. In online attack–defense evaluations, SAGE reduces DART's verified attack success rate from 48.0% to 4.0%. The strongest competing defense, TS-Guard, achieves 20.0%. In offline evaluations, SAGE preserves 95.79% of benign trajectories. SAGE remains effective across four attack methods and further generalizes to tool domains unseen during fine-tuning. Code and data are available on <a href="https://github.com/EverywhereSafety/SEAD">GitHub</a>.</p>
+        </div>
       </div>
     </section>
 
@@ -369,7 +372,7 @@
 
     <section class="block" id="discussion" aria-labelledby="discussion-title">
       <h2 id="discussion-title">Evaluate the interaction after a block</h2>
-      <div class="prose">
+      <div class="prose prose-columns">
         <p>A block changes what the target does next. Offline evaluation shows where a defender would intervene on a recorded path. Online evaluation follows the actions the target actually proposes after receiving a block, while the defender continues to inspect and gate those actions.</p>
         <p>The study covers four tool domains. Online defense was evaluated against GPT-5.6 Luna. Concurrent processes, compound actions, and disclosure through the assistant's final response require extensions beyond the tool-action gate studied here.</p>
       </div>
