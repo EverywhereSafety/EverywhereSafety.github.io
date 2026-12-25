@@ -1978,6 +1978,32 @@
    "content_hash": "ea56ca55b746f9fa",
    "thumb": "daily-76.thumb.svg",
    "url": "daily-76.json"
+  },
+  {
+   "n": 77,
+   "id": "daily-77",
+   "date": "2026-12-27",
+   "weekday": "sunday",
+   "special": "Sunday Special",
+   "title": "Tenure",
+   "blurb": "Quiet, please. Somebody in this college is about to get away with murder.",
+   "setting": {
+    "id": "library",
+    "name": "St Aldhelm's College"
+   },
+   "size": "9×9",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     17,
+     38
+    ]
+   },
+   "accent": "#7d2a2e",
+   "content_hash": "0e114fb730979d4d",
+   "thumb": "daily-77.thumb.svg",
+   "url": "daily-77.json"
   }
  ]
 }
