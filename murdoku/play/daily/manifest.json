@@ -2004,6 +2004,32 @@
    "content_hash": "0e114fb730979d4d",
    "thumb": "daily-77.thumb.svg",
    "url": "daily-77.json"
+  },
+  {
+   "n": 78,
+   "id": "daily-78",
+   "date": "2026-12-28",
+   "weekday": "monday",
+   "special": null,
+   "title": "Frostbite",
+   "blurb": "The lodge has a guest book, a locked door and a host who never takes a day off.",
+   "setting": {
+    "id": "chalet",
+    "name": "Edelweiss Lodge"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "easy",
+    "label": "Easy",
+    "minutes": [
+     2,
+     6
+    ]
+   },
+   "accent": "#a23b2c",
+   "content_hash": "884c2848ed717a2a",
+   "thumb": "daily-78.thumb.svg",
+   "url": "daily-78.json"
   }
  ]
 }
