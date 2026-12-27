@@ -2030,6 +2030,32 @@
    "content_hash": "884c2848ed717a2a",
    "thumb": "daily-78.thumb.svg",
    "url": "daily-78.json"
+  },
+  {
+   "n": 79,
+   "id": "daily-79",
+   "date": "2026-12-29",
+   "weekday": "tuesday",
+   "special": null,
+   "title": "A Private Collection",
+   "blurb": "A gala for the new wing, a family feud and a curator with a secret.",
+   "setting": {
+    "id": "museum",
+    "name": "The Halloway Museum"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     3,
+     7
+    ]
+   },
+   "accent": "#8e2c32",
+   "content_hash": "27f414ac8538dd76",
+   "thumb": "daily-79.thumb.svg",
+   "url": "daily-79.json"
   }
  ]
 }
