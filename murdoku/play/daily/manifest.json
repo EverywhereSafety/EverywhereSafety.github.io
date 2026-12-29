@@ -2082,6 +2082,32 @@
    "content_hash": "d83d751ac4f73185",
    "thumb": "daily-80.thumb.svg",
    "url": "daily-80.json"
+  },
+  {
+   "n": 81,
+   "id": "daily-81",
+   "date": "2026-12-31",
+   "weekday": "thursday",
+   "special": "New Year's Eve",
+   "title": "The Stroke of Midnight",
+   "blurb": "Champagne on ice, the band counting down, and a toast that one passenger will never finish.",
+   "setting": {
+    "id": "liner",
+    "name": "RMS Aurelia"
+   },
+   "size": "7×7",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     5,
+     10
+    ]
+   },
+   "accent": "#1e5a7a",
+   "content_hash": "62a576dde4c25ead",
+   "thumb": "daily-81.thumb.svg",
+   "url": "daily-81.json"
   }
  ]
 }
