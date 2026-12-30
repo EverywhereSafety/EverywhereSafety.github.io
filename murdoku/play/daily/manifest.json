@@ -2108,6 +2108,32 @@
    "content_hash": "62a576dde4c25ead",
    "thumb": "daily-81.thumb.svg",
    "url": "daily-81.json"
+  },
+  {
+   "n": 82,
+   "id": "daily-82",
+   "date": "2027-01-01",
+   "weekday": "friday",
+   "special": "New Year's Day",
+   "title": "New Year, Old Grudges",
+   "blurb": "Resolutions were made last night. One of them has already been carried out.",
+   "setting": {
+    "id": "manor",
+    "name": "Alderwick Manor"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "medium",
+    "label": "Medium",
+    "minutes": [
+     8,
+     15
+    ]
+   },
+   "accent": "#3d6a5b",
+   "content_hash": "dbc46f4c421a665c",
+   "thumb": "daily-82.thumb.svg",
+   "url": "daily-82.json"
   }
  ]
 }
