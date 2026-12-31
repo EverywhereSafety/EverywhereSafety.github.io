@@ -2134,6 +2134,32 @@
    "content_hash": "dbc46f4c421a665c",
    "thumb": "daily-82.thumb.svg",
    "url": "daily-82.json"
+  },
+  {
+   "n": 83,
+   "id": "daily-83",
+   "date": "2027-01-02",
+   "weekday": "saturday",
+   "special": null,
+   "title": "Emergency Stop",
+   "blurb": "The border guards are asleep, the tea has gone cold and one compartment has gone very quiet.",
+   "setting": {
+    "id": "train",
+    "name": "The Midnight Meridian"
+   },
+   "size": "8×8",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     11,
+     22
+    ]
+   },
+   "accent": "#2f5c48",
+   "content_hash": "ead0b7d4b3e9e3ac",
+   "thumb": "daily-83.thumb.svg",
+   "url": "daily-83.json"
   }
  ]
 }
