@@ -2160,6 +2160,32 @@
    "content_hash": "ead0b7d4b3e9e3ac",
    "thumb": "daily-83.thumb.svg",
    "url": "daily-83.json"
+  },
+  {
+   "n": 84,
+   "id": "daily-84",
+   "date": "2027-01-03",
+   "weekday": "sunday",
+   "special": "Sunday Special",
+   "title": "The Gardener's Revenge",
+   "blurb": "The heating has failed, the judging is at dawn, and tempers are running hotter than the pipes.",
+   "setting": {
+    "id": "glasshouse",
+    "name": "Thornbury Glasshouses"
+   },
+   "size": "9×9",
+   "difficulty": {
+    "band": "hard",
+    "label": "Hard",
+    "minutes": [
+     17,
+     38
+    ]
+   },
+   "accent": "#2f7d5f",
+   "content_hash": "3da33ca2f85d9d88",
+   "thumb": "daily-84.thumb.svg",
+   "url": "daily-84.json"
   }
  ]
 }
