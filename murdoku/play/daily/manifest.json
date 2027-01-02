@@ -2186,6 +2186,32 @@
    "content_hash": "3da33ca2f85d9d88",
    "thumb": "daily-84.thumb.svg",
    "url": "daily-84.json"
+  },
+  {
+   "n": 85,
+   "id": "daily-85",
+   "date": "2027-01-04",
+   "weekday": "monday",
+   "special": null,
+   "title": "The Forger's Gambit",
+   "blurb": "Every artefact has a story. Tonight one of the guests became part of the collection.",
+   "setting": {
+    "id": "museum",
+    "name": "The Halloway Museum"
+   },
+   "size": "6×6",
+   "difficulty": {
+    "band": "easy",
+    "label": "Easy",
+    "minutes": [
+     2,
+     6
+    ]
+   },
+   "accent": "#8e2c32",
+   "content_hash": "a4bcd950b14fc5f3",
+   "thumb": "daily-85.thumb.svg",
+   "url": "daily-85.json"
   }
  ]
 }
